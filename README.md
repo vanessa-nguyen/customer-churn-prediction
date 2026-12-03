@@ -17,7 +17,7 @@ In the telecommunications industry, retaining existing customers is critical as 
 
 ## Methodology (CRISP-DM)
 1. **Business Understanding:** Defined telecom customer churn as a binary classification problem to support targeted retention strategies.
-2. **Data Understanding:** Audited all 39 variables and generated summary statistics, histograms, countplots, and boxplots to inspect distributions and outliers.
+2. **Data Understanding:** Looked at 39 variables and generated summary statistics, histograms, countplots, and boxplots to inspect distributions and outliers.
 3. **Data Preparation:** Cleaned features and split the dataset into training and testing sets using `train_test_split`.
 4. **Modeling:** Trained a `DecisionTreeClassifier` in scikit-learn to predict customer churn.
 5. **Evaluation:** Assessed model performance using a Confusion Matrix (`ConfusionMatrixDisplay`) and `classification_report` (precision, recall, F1-score, and accuracy).

@@ -22,20 +22,14 @@ In the telecommunications industry, retaining existing customers is critical as 
 4. **Modeling:** Trained a `DecisionTreeClassifier` in scikit-learn to predict customer churn.
 5. **Evaluation:** Assessed model performance using a Confusion Matrix (`ConfusionMatrixDisplay`) and `classification_report` (precision, recall, F1-score, and accuracy).
 
-## Model Results
-*(Update these values with the final outputs from your notebook)*
-* **Accuracy:** `[XX.X%]`
-* **Precision (Churn):** `[0.XX]`
-* **Recall (Churn):** `[0.XX]`
-* **Key Takeaway:** `[1–2 sentences on which features mattered most or how the model performed]`
+## Best Model Results
+* **Accuracy:** `[70%]`
+* **Precision (Churn):** `[0.49]`
+* **Recall (Churn):** `[0.60]`
+* **Key Takeaway:** `[The model focused on features tenure, employ, and yes on a customer having internet service.]`
 
 ## Tools & Libraries
 * **Environment:** Google Colab (Python)
 * **Data Manipulation:** `pandas`
 * **Visualization:** `seaborn`, `matplotlib`
 * **Machine Learning:** `scikit-learn` (`DecisionTreeClassifier`, `train_test_split`, `confusion_matrix`, `classification_report`)
-
-## How to Run
-1. Click the **"Open in Colab"** badge at the top of the `.ipynb` file in this repository.
-2. Upload `CutomerChurnData.csv` to your Google Drive and update the file path in the `pd.read_csv()` cell.
-3. Run all cells sequentially to reproduce the visualizations and model evaluation.
